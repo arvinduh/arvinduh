@@ -42,7 +42,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
-
-# FYI this should be safe with the _ prefixes in the if-elif blocks...
 ```
